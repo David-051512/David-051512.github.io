@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/"
+  },
+  {
+    "path": "/diagnosis"
+  },
+  {
+    "path": "/market"
+  },
+  {
+    "path": "/ledger"
+  },
+  {
+    "path": "/funnel"
+  },
+  {
+    "path": "/policy"
+  },
+  {
+    "path": "/resume"
+  },
+  {
+    "path": "/report"
+  },
+  {
+    "path": "/method"
+  },
+  {
+    "path": "/deploy"
+  }
+]
